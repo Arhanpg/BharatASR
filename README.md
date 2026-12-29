@@ -409,3 +409,10 @@ The project is therefore **not a concluded accuracy benchmark yet**. The defensi
 
 See [LICENSE](LICENSE). Each model/checkpoint and hosted service is also subject to its own license and usage terms.
 
+## Research-grade ASR architecture
+
+The target compares a single multilingual model, language-routed local models, selective ASR ensemble, human-reviewed cascade and evidence-driven hybrid. The current README's caveat remains binding: without human-verified reference transcripts and alignment, the existing Whisper/Vaani diagnostics are not WER/CER accuracy and there is no validated Sanskrit/Prakrit long-form winner.
+
+Build the ground-truth corpus first, stratified by language, dialect, domain and recording type. Evaluate WER/CER, term accuracy, timestamp error, repetition/omission, latency, VRAM and cost per accepted hour. Vaani, SraVaani, IndicConformer and hosted candidates remain version/license/access-specific alternatives, not automatic winners.
+
+See [Indic ASR model selection and evaluation architecture](docs/INDIC_ASR_MODEL_SELECTION_AND_EVALUATION_ARCHITECTURE_2026-12-30.md).
