@@ -416,3 +416,8 @@ The target compares a single multilingual model, language-routed local models, s
 Build the ground-truth corpus first, stratified by language, dialect, domain and recording type. Evaluate WER/CER, term accuracy, timestamp error, repetition/omission, latency, VRAM and cost per accepted hour. Vaani, SraVaani, IndicConformer and hosted candidates remain version/license/access-specific alternatives, not automatic winners.
 
 See [Indic ASR model selection and evaluation architecture](docs/INDIC_ASR_MODEL_SELECTION_AND_EVALUATION_ARCHITECTURE_2026-12-30.md).
+
+
+## Ecosystem capability plan
+
+See the [Independent execution plan](docs/INDEPENDENT_EXECUTION_PLAN_2026-12-31.md) for standalone phases, evaluation evidence and optional integration boundaries.
