@@ -78,3 +78,23 @@ Keep this as a reusable library/CLI/worker unless a genuine cross-agent runtime 
 ## First task
 
 Build or validate the first human-verified reference corpus and run a single reproducible baseline with explicit per-language WER/CER and device telemetry.
+
+
+### Phase 8 — Indic-ASR SkillManifest and language SkillPacks
+
+**Status:** PLANNED after a gold reference corpus and baseline evaluation are established.
+
+- Publish SkillManifest for ASR corpus QA, baseline inference, language routing, alignment and transcript correction.
+- Compose packs by task and language only where data/model support is demonstrated; preserve raw vs normalized transcript and script semantics.
+- Declare model/checkpoint/runtime/license as actual capability dependencies, not assumed availability.
+- Add separate consent/rights and human-review boundaries.
+
+**Exit:** every pack has a supported language/model route or returns unavailable; no accuracy status inferred from token count.
+
+### Phase 9 — ASR skill evaluation and downstream adapter
+
+- Compare baseline vs selected skill with frozen human transcript/speaker/recording splits.
+- Record per-language WER/CER, time alignment, hallucination/omission, correction time, resource use and calibration.
+- Publish typed transcript artifact refs for VidTrace/ShortsLM after conformance tests.
+
+**Exit:** an independently reproducible EvaluationRun exists for each supported language family and consumer contract tests preserve timeline/rights metadata.
