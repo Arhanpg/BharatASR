@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0.0",
+  "skill_id": "indic-asr-evaluation",
+  "skill_version": "0.1.0",
+  "display_name": "Indic ASR Evaluation",
+  "description": "First-party instruction skill owned by BharatASR.",
+  "owner_repository": "Arhanpg/BharatASR",
+  "kind": "INSTRUCTION_ONLY",
+  "lifecycle_status": "DRAFT",
+  "implementation_status": "DOCUMENTED",
+  "evaluation_status": "PLANNED",
+  "entrypoint": {
+    "format": "AGENT_SKILL_MD",
+    "path": "skills/indic-asr-evaluation/SKILL.md",
+    "uri": null
+  },
+  "activation": {
+    "triggers": [
+      "Benchmark ASR for Indic or code-switched audio"
+    ],
+    "non_triggers": [
+      "Claim model accuracy without human ground-truth transcripts"
+    ]
+  },
+  "dependencies": [
+    {
+      "skill_id": "data-ai.ml-experimentation",
+      "version_range": "*",
+      "required": true
+    },
+    {
+      "skill_id": "data-ai.data-analysis",
+      "version_range": "*",
+      "required": true
+    },
+    {
+      "skill_id": "testing.performance-testing",
+      "version_range": "*",
+      "required": false
+    }
+  ],
+  "capability_refs": [],
+  "input_schema_uris": [],
+  "output_schema_uris": [],
+  "effect_policy": {
+    "risk_class": "HIGH",
+    "side_effects": [
+      "READ_ONLY",
+      "LOCAL_MUTATION"
+    ],
+    "auth_scopes": [],
+    "approval_required": true
+  },
+  "data_policy": {
+    "data_classes": [
+      "INTERNAL",
+      "CONFIDENTIAL"
+    ],
+    "rights_requirements": [
+      "Audio processing and retention require explicit rights/consent"
+    ],
+    "retention_class": null,
+    "untrusted_inputs": true
+  },
+  "resource_requirements": {
+    "classes": [
+      "CPU",
+      "GPU",
+      "MEDIA",
+      "HUMAN_REVIEW"
+    ],
+    "max_concurrency": 1,
+    "estimated_memory_mb": null,
+    "estimated_vram_mb": null
+  },
+  "execution": {
+    "timeout_seconds": 1800,
+    "max_attempts": 1,
+    "idempotent": false,
+    "cancellation": "COOPERATIVE",
+    "budget_ref": null
+  },
+  "compatibility": {
+    "agent_runtimes": [
+      "Codex",
+      "Antigravity"
+    ],
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "toolchain_constraints": []
+  },
+  "validation": {
+    "suite_path": null,
+    "evaluation_run_refs": [],
+    "release_thresholds": {},
+    "last_evaluated_at": null
+  },
+  "provenance": {
+    "source_kind": "FIRST_PARTY",
+    "source_repository": "Arhanpg/BharatASR",
+    "source_commit": "9bf8065d493f18a6692685438be46d5fdf8ff1cb",
+    "upstream_uri": null,
+    "upstream_revision": null,
+    "license_spdx": null,
+    "license_status": "UNKNOWN",
+    "content_sha256": null
+  }
+}
