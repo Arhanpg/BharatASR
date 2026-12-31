@@ -98,3 +98,12 @@ Build or validate the first human-verified reference corpus and run a single rep
 - Publish typed transcript artifact refs for VidTrace/ShortsLM after conformance tests.
 
 **Exit:** an independently reproducible EvaluationRun exists for each supported language family and consumer contract tests preserve timeline/rights metadata.
+
+
+## SkillPack and future architecture references
+
+- [Repository phase SkillPack](../skill-packs/phase-skill-pack.v1.json)
+- [Append-only post-roadmap architecture extensions](POST_ROADMAP_ARCHITECTURE_EXTENSIONS_2027.md)
+- [Central skill adoption and governance programme](https://github.com/Arhanpg/Skills.md-/blob/main/docs/SKILL_ADOPTION_AND_PHASE_EXTENSION_2026-12-31.md)
+
+The SkillPack is a phase-selection overlay, not proof of runtime skill loading or callable capability readiness. Preserve the canonical phase numbering above.
