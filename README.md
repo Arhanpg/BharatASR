@@ -421,3 +421,10 @@ See [Indic ASR model selection and evaluation architecture](docs/INDIC_ASR_MODEL
 ## Ecosystem capability plan
 
 See the [Independent execution plan](docs/INDEPENDENT_EXECUTION_PLAN_2026-12-31.md) for standalone phases, evaluation evidence and optional integration boundaries.
+
+
+## Project-owned skill
+
+- [skills/indic-asr-evaluation/SKILL.md](skills/indic-asr-evaluation/SKILL.md) — Indic ASR evaluation skill.
+- [SkillManifest](skills/indic-asr-evaluation/skill-manifest.json) — draft metadata; implementation/evaluation remains documented/planned until tested.
+- Generic skill dependencies and cross-repository routing: [ecosystem skill matrix](https://github.com/Arhanpg/Skills.md-/blob/main/docs/ECOSYSTEM_SKILL_ROUTING_MATRIX_2026-12-31.md).
