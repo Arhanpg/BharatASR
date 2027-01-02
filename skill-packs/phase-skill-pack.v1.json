@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "pack_id": "bharatasr.phase-skills",
-  "pack_version": "1.0.0",
+  "pack_version": "1.1.0",
   "display_name": "BharatASR Phase Skill Pack",
   "owner_repository": "Arhanpg/BharatASR",
   "activation": {
@@ -111,6 +111,27 @@
       "requirement": "OPTIONAL",
       "precedence": 60,
       "reason": "Optional pinned ECC source guidance for speech/model/video analysis. Confirm the library and benchmark assumptions match the repository's implementation before adapting; reference grants no tools or permissions."
+    },
+    {
+      "skill_id": "data-ai.local-model-capacity-planning",
+      "version_range": "^0.1.0",
+      "requirement": "RECOMMENDED",
+      "precedence": 80,
+      "reason": "Use for local ASR model sizing and measured hardware profile; fit estimates must not be represented as benchmark results."
+    },
+    {
+      "skill_id": "data-ai.local-speech-pipeline-orchestration",
+      "version_range": "^0.1.0",
+      "requirement": "OPTIONAL",
+      "precedence": 60,
+      "reason": "Use only when implementing streaming VAD/STT or real-time voice interaction; batch ASR remains the benchmark's current core."
+    },
+    {
+      "skill_id": "testing.agent-skill-evaluation",
+      "version_range": "^0.1.0",
+      "requirement": "OPTIONAL",
+      "precedence": 60,
+      "reason": "Use for staged evaluation of repository-owned agent skills; ASR model quality still requires gold transcript evaluation, not skill scores."
     }
   ],
   "conflict_policy": "BLOCK_AND_ESCALATE",

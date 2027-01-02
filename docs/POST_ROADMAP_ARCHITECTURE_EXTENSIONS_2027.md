@@ -64,3 +64,26 @@ MoneyPrinterTurbo shows how TTS voice identity, transcript timing, subtitle shap
 - **Phase 18:** Feed validated transcript timing to Video-Editor-Agent's subtitle pipeline with language-specific shaping/readability checks.
 - **Phase 19:** Add retention/rights and quality metadata for collected or uploaded audio; preserve source provenance and model version.
 
+
+
+## BharatASR phases 20–22 — speech pipeline and evaluation hardening
+
+### Phase 20 — Streaming speech-stage compatibility
+
+Define a bounded optional streaming adapter around the existing batch ASR core. The contract must preserve partial/final transcript events, language/script labels, segment/word timing, source audio hash, chunk offsets and model/runtime identity. VAD and chunking changes must be evaluated because pauses and repeated phrases may be meaningful in chants, sermons and religious discourse. Streaming output is provisional until final reconciliation and human review.
+
+**Source reference:** Hugging Face Speech-to-Speech (Apache-2.0). Reuse its replaceable VAD/STT stage boundary only; real-time dialogue and TTS are outside the ASR benchmark's core scope. Exit evidence: chunk-boundary fixtures, duplicate/missing segment tests, cancellation/reconnect tests and batch-vs-stream alignment report.
+
+### Phase 21 — Hardware-aware Indic ASR model-fit record
+
+For every local candidate record hardware availability, backend, model/checkpoint revision, precision/quantization, context/chunk length, batch size, concurrency, RAM/VRAM peak, cold-start/load time, throughput and real-time factor. Predicted fit and throughput must be marked as estimates; only measurements from the same frozen audio set and environment can enter a comparison table. A model that fits VRAM but causes unacceptable RTF or thermal throttling is not a practical winner.
+
+**Source reference:** LLMFit (MIT), via central `data-ai.local-model-capacity-planning`. Exit evidence: known/unknown VRAM cases, CPU fallback, OOM and long-recording cases, with raw benchmark configuration retained.
+
+### Phase 22 — Gold transcript and evaluator reliability gate
+
+Before changing the recommended model, require recording-disjoint and speaker-disjoint gold references, adjudicated normalization policy for each language/script, locked held-out data and per-language uncertainty. Report WER/CER, domain-term accuracy, timestamp deviation, repetition/omission, Unicode replacement and review effort separately. No global aggregate may conceal Sanskrit/Prakrit or code-switch failure. Preserve simulated/calibrated results in a distinct table from measured inference.
+
+**Source methodology:** NVIDIA SkillEvaluator (Apache-2.0), adapted as staged static/data/harness checks followed by human-verified paired model evaluation. Exit evidence: exact corpus/model/evaluator versions, negative and invalid-output cases, reproducible scores and expert adjudication.
+
+All three phases remain PLANNED. The current README warning remains binding: no human-verified gold transcripts means no WER/CER-based winner.
